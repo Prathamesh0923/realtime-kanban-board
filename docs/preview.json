@@ -1,0 +1,1 @@
+{"cmd":"sh -c 'cd backend && ./venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000 & cd frontend && NEXT_PUBLIC_API_URL=http://localhost:8000 NEXT_PUBLIC_WS_URL=ws://localhost:8000/ws ./node_modules/.bin/next dev -H 127.0.0.1 -p PORT; wait'","path":"/","wait":40}
